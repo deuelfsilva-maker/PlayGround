@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>Reino das Sombras</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="game" aria-label="Reino das Sombras - jogo de plataforma"></canvas>
+
+  <div id="hud">
+    <div class="brand"><span class="brand-mark">◆</span><div><b>REINO DAS SOMBRAS</b><small>Terras Perdidas</small></div></div>
+    <div class="vitals">
+      <div class="bar-row"><span>HP</span><div class="bar hp"><i id="hpBar"></i></div><b id="hpText">100</b></div>
+      <div class="bar-row"><span>XP</span><div class="bar xp"><i id="xpBar"></i></div><b id="xpText">0</b></div>
+    </div>
+    <div class="stats"><div><small>MOEDAS</small><b id="coins">0</b></div><div><small>DROPS</small><b id="drops">0</b></div></div>
+  </div>
+
+  <div id="areaName"><small>REGIÃO ATUAL</small><b>PLANÍCIE DOURADA</b></div>
+
+  <div id="quest">
+    <div class="quest-head"><span>✦</span><b>MISSÃO ATIVA</b></div>
+    <p id="questText">Derrote 5 criaturas</p>
+    <div class="quest-progress"><i id="questBar"></i></div>
+  </div>
+
+  <div id="hint"><b>E</b><span>Interagir</span></div>
+  <div id="toast"></div>
+
+  <div id="controls">
+    <div class="dpad">
+      <button data-key="ArrowLeft" aria-label="Esquerda">‹</button>
+      <button data-key="ArrowRight" aria-label="Direita">›</button>
+    </div>
+    <div class="actions">
+      <button class="jump" data-key=" ">A<span>Pular</span></button>
+      <button class="attack" data-key="j">B<span>Atacar</span></button>
+    </div>
+  </div>
+
+  <div id="shop" class="panel hidden">
+    <button id="closeShop" class="close">×</button>
+    <div class="panel-title"><small>MERCADOR DAS RUÍNAS</small><b>Forja Arcana</b></div>
+    <div id="shopItems"></div>
+  </div>
+
+  <div id="inventory" class="panel hidden">
+    <button id="closeInventory" class="close">×</button>
+    <div class="panel-title"><small>MOCHILA</small><b>Inventário</b></div>
+    <div id="inventoryGrid"></div>
+  </div>
+
+  <button id="inventoryBtn" title="Inventário">🎒</button>
+
+  <div id="titleScreen">
+    <div class="title-card">
+      <small>UMA AVENTURA FORA DAS SOMBRAS</small>
+      <h1>REINO DAS<br><em>SOMBRAS</em></h1>
+      <p>Explore terras antigas, desafie monstros e recupere os artefatos perdidos.</p>
+      <button id="startBtn">INICIAR AVENTURA <span>→</span></button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
